@@ -4,7 +4,7 @@
   My Name is Ramon
 </h1>
 <h3 align="left">
-  Lecturer | Enterprise Software Architect & Fullstack Engineer  | Project Management
+  Lecturer | Enterprise Software Architect & Fullstack Engineer  | Project Management | System Analyst
 </h3>
 <!-- <h3 align="left">
   Interested in AI, MES, ERP & e-commerce systems 1

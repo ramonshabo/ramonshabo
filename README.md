@@ -410,14 +410,14 @@ I love being able to use the best of technology to help people's lives.
       <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="icon" width="50" height="50" />
       <br>C++
     </td>
-    <td align="center" width="90">
+    <!-- <td align="center" width="90">
       <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="icon" width="50" height="50" />
       <br>Github
     </td>
     <td align="center" width="90">
       <img src="https://techstack-generator.vercel.app/jest-icon.svg" alt="icon" width="50" height="50" />
       <br>Jest
-    </td>
+    </td> -->
     <td align="center" width="90">
       <img src="https://techstack-generator.vercel.app/nginx-icon.svg" alt="icon" width="50" height="50" />
       <br>Nginx

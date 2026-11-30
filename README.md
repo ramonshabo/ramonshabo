@@ -213,10 +213,6 @@ I love being able to use the best of technology to help people's lives.
   <br>Laravel
   </td>
   <td align="center" width="90">
-  <img src="https://skillicons.dev/icons?i=graphql" width="50" height="50" alt="GraphQL" />
-  <br>GraphQL
-  </td>
-  <td align="center" width="90">
   <img src="https://skillicons.dev/icons?i=gcp" width="50" height="50" alt="Google Cloud" />
   <br>GCP
   </td>
@@ -259,10 +255,6 @@ I love being able to use the best of technology to help people's lives.
   <br>Node.js
   </td>
   <td align="center" width="90">
-  <img src="https://skillicons.dev/icons?i=rust" width="50" height="50" alt="Rust" />
-  <br>Rust
-  </td>
-  <td align="center" width="90">
   <img src="https://skillicons.dev/icons?i=go" width="50" height="50" alt="Golang" />
   <br>Golang
   </td>
@@ -303,10 +295,6 @@ I love being able to use the best of technology to help people's lives.
   <td align="center" width="90">
   <img src="https://skillicons.dev/icons?i=firebase" width="50" height="50" alt="firebase" />
   <br>Firebase
-  </td>
-  <td align="center" width="90">
-  <img src="https://skillicons.dev/icons?i=rabbitmq" width="50" height="50" alt="Next.js" />
-  <br>RabbitMQ
   </td>
 </tr>
 <tr>
@@ -353,10 +341,6 @@ I love being able to use the best of technology to help people's lives.
 </tr>
 <tr>
   <td align="center" width="90">
-  <img src="https://skillicons.dev/icons?i=dotnet" width="50" height="50" alt="dotnet" />
-  <br>.Net
-  </td>
-  <td align="center" width="90">
   <img src="https://skillicons.dev/icons?i=cs" alt="icon" width="50" height="50" />
   <br>C#
   </td>
@@ -379,6 +363,18 @@ I love being able to use the best of technology to help people's lives.
   <td align="center" width="90">
   <img src="https://skillicons.dev/icons?i=flutter" width="50" height="50" alt="Flutter" />
   <br>Flutter
+  </td>
+  <td align="center" width="90">
+  <img src="https://skillicons.dev/icons?i=graphql" width="50" height="50" alt="GraphQL" />
+  <br>GraphQL
+  </td>
+  <td align="center" width="90">
+  <img src="https://skillicons.dev/icons?i=rabbitmq" width="50" height="50" alt="Next.js" />
+  <br>RabbitMQ
+  </td>
+  <td align="center" width="90">
+  <img src="https://skillicons.dev/icons?i=rust" width="50" height="50" alt="Rust" />
+  <br>Rust
   </td>
 </tr>
 </table>

@@ -200,13 +200,13 @@ I love being able to use the best of technology to help people's lives.
   <img src="https://skillicons.dev/icons?i=bootstrap" width="50" height="50" alt="Bootstrap" />
   <br>Bootstrap
   </td>
-  <td align="center" width="90">
-  <img src="https://skillicons.dev/icons?i=threejs" width="50" height="50" alt="Three.js" />
-  <br>Three.js
+   <td align="center" width="90">
+  <img src="https://skillicons.dev/icons?i=go" width="50" height="50" alt="golang" />
+  <br>Golang
   </td>
   <td align="center" width="90">
-  <img src="https://skillicons.dev/icons?i=adonis" width="50" height="50" alt="adonis" />
-  <br>Adonis
+  <img src="https://skillicons.dev/icons?i=rust" width="50" height="50" alt="Rust" />
+  <br>Rust
   </td>
   <td align="center" width="90">
   <img src="https://skillicons.dev/icons?i=laravel" width="50" height="50" alt="laravel" />
@@ -255,23 +255,11 @@ I love being able to use the best of technology to help people's lives.
   <br>Node.js
   </td>
   <td align="center" width="90">
-  <img src="https://skillicons.dev/icons?i=go" width="50" height="50" alt="Golang" />
-  <br>Golang
+  <img src="https://skillicons.dev/icons?i=express" width="50" height="50" alt="Express" />
+  <br>Express
   </td>
 </tr>
 <tr>
-  <td align="center" width="90">
-  <img src="https://skillicons.dev/icons?i=nestjs" width="50" height="50" alt="nestjs" />
-  <br>Nest
-  </td>
-  <td align="center" width="90">
-  <img src="https://skillicons.dev/icons?i=elasticsearch" width="50" height="50" alt="elasticsearch" />
-  <br>Elastic
-  </td>
-  <td align="center" width="90">
-  <img src="https://skillicons.dev/icons?i=fastapi" alt="icon" width="50" height="50" />
-  <br>FastAPI
-  </td>
   <td align="center" width="90">
   <img src="https://skillicons.dev/icons?i=python" alt="icon" width="50" height="50" />
   <br>Python
@@ -279,6 +267,14 @@ I love being able to use the best of technology to help people's lives.
   <td align="center" width="90">
   <img src="https://skillicons.dev/icons?i=django" alt="icon" width="50" height="50" />
   <br>Django
+  </td>
+  <td align="center" width="90">
+  <img src="https://skillicons.dev/icons?i=sklearn" alt="icon" width="50" height="50" />
+  <br>sklearn
+  </td>
+  <td align="center" width="90">
+  <img src="https://skillicons.dev/icons?i=fastapi" alt="icon" width="50" height="50" />
+  <br>FastAPI
   </td>
   <td align="center" width="90">
   <img src="https://skillicons.dev/icons?i=anaconda" width="50" height="50" alt="anaconda" />
@@ -296,6 +292,11 @@ I love being able to use the best of technology to help people's lives.
   <img src="https://skillicons.dev/icons?i=firebase" width="50" height="50" alt="firebase" />
   <br>Firebase
   </td>
+  <td align="center" width="90">
+  <img src="https://skillicons.dev/icons?i=nestjs" width="50" height="50" alt="nestjs" />
+  <br>Nest
+  </td>
+
 </tr>
 <tr>
   <td align="center" width="90">
@@ -373,8 +374,8 @@ I love being able to use the best of technology to help people's lives.
   <br>RabbitMQ
   </td>
   <td align="center" width="90">
-  <img src="https://skillicons.dev/icons?i=rust" width="50" height="50" alt="Rust" />
-  <br>Rust
+  <img src="https://skillicons.dev/icons?i=elasticsearch" width="50" height="50" alt="elasticsearch" />
+  <br>Elastic
   </td>
 </tr>
 </table>

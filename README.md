@@ -326,10 +326,10 @@ I love being able to use the best of technology to help people's lives.
   <img src="https://skillicons.dev/icons?i=kubernetes" width="50" height="50" alt="Next.js" />
   <br>Kubernetes
   </td>
-    <td align="center" width="90">
+    <!-- <td align="center" width="90">
   <img src="https://skillicons.dev/icons?i=kafka" width="50" height="50" alt="Next.js" />
   <br>Kafka
-  </td>
+  </td> -->
   <td align="center" width="90">
   <img src="https://skillicons.dev/icons?i=jenkins" width="50" height="50" alt="Jenkins" />
   <br>Jenkins

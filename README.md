@@ -196,10 +196,10 @@ I love being able to use the best of technology to help people's lives.
       <img src="https://skillicons.dev/icons?i=tailwind" width="50" height="50" alt="Tailwind" />
       <br>Tailwind
     </td>
-    <td align="center" width="90">
+    <!-- <td align="center" width="90">
       <img src="https://techstack-generator.vercel.app/sass-icon.svg" alt="icon" width="50" height="50" />
       <br>Sass
-    </td>
+    </td> -->
     <td align="center" width="90">
       <img src="https://skillicons.dev/icons?i=bootstrap" width="50" height="50" alt="Bootstrap" />
       <br>Bootstrap
@@ -208,10 +208,10 @@ I love being able to use the best of technology to help people's lives.
       <img src="https://skillicons.dev/icons?i=threejs" width="50" height="50" alt="Three.js" />
       <br>Three.js
     </td>
-    <td align="center" width="90">
+    <!-- <td align="center" width="90">
       <img src="https://techstack-generator.vercel.app/webpack-icon.svg" alt="icon" width="50" height="50" />
       <br>Webpack
-    </td>
+    </td> -->
     <td align="center" width="90">
       <img src="https://skillicons.dev/icons?i=adonis" width="50" height="50" alt="adonis" />
       <br>Adonis
@@ -247,10 +247,10 @@ I love being able to use the best of technology to help people's lives.
       <img src="https://skillicons.dev/icons?i=nextjs" width="50" height="50" alt="Next" />
       <br>Next.js
     </td>
-    <td align="center" width="90">
+    <!-- <td align="center" width="90">
       <img src="https://techstack-generator.vercel.app/redux-icon.svg" alt="icon" width="50" height="50" />
       <br>Redux
-    </td>
+    </td> -->
     <td align="center" width="90">
       <img src="https://skillicons.dev/icons?i=vue" width="50" height="50" alt="Vue" />
       <br>Vue
@@ -289,10 +289,10 @@ I love being able to use the best of technology to help people's lives.
       <img src="https://skillicons.dev/icons?i=fastapi" alt="icon" width="50" height="50" />
       <br>FastAPI
     </td>
-    <td align="center" width="90">
+    <!-- <td align="center" width="90">
       <img src="https://techstack-generator.vercel.app/gatsby-icon.svg" alt="icon" width="50" height="50" />
       <br>Gatsby
-    </td>
+    </td> -->
     <td align="center" width="90">
       <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="50" height="50" />
       <br>Python
@@ -388,14 +388,14 @@ I love being able to use the best of technology to help people's lives.
       <img src="https://techstack-generator.vercel.app/kubernetes-icon.svg" width="50" height="50" alt="Next.js" />
       <br>Kubernetes
     </td>
-    <td align="center" width="90">
+    <!-- <td align="center" width="90">
       <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="icon" width="50" height="50" />
       <br>Java
     </td>
     <td align="center" width="90">
       <img src="https://skillicons.dev/icons?i=ruby" width="50" height="50" alt="Next.js" />
       <br>Ruby
-    </td>
+    </td> -->
   </tr>
   <tr>
     <td align="center" width="90">

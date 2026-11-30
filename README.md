@@ -331,10 +331,6 @@ I love being able to use the best of technology to help people's lives.
   <br>Supabase
   </td>
   <td align="center" width="90">
-  <img src="https://skillicons.dev/icons?i=flutter" width="50" height="50" alt="Flutter" />
-  <br>Flutter
-  </td>
-  <td align="center" width="90">
   <img src="https://skillicons.dev/icons?i=docker" width="50" height="50" alt="Next.js" />
   <br>Docker
   </td>
@@ -350,6 +346,10 @@ I love being able to use the best of technology to help people's lives.
   <img src="https://skillicons.dev/icons?i=jenkins" width="50" height="50" alt="Jenkins" />
   <br>Jenkins
   </td>
+  <td align="center" width="90">
+  <img src="https://skillicons.dev/icons?i=grafana" width="50" height="50" alt="grafana" />
+  <br>Grafana
+  </td>
 </tr>
 <tr>
   <td align="center" width="90">
@@ -357,19 +357,19 @@ I love being able to use the best of technology to help people's lives.
   <br>.Net
   </td>
   <td align="center" width="90">
-  <img src="https://techstack-generator.vercel.app/csharp-icon.svg" alt="icon" width="50" height="50" />
+  <img src="https://skillicons.dev/icons?i=cs" alt="icon" width="50" height="50" />
   <br>C#
   </td>
   <td align="center" width="90">
-  <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="icon" width="50" height="50" />
+  <img src="https://skillicons.dev/icons?i=cpp" alt="icon" width="50" height="50" />
   <br>C++
   </td>
   <td align="center" width="90">
-  <img src="https://techstack-generator.vercel.app/nginx-icon.svg" alt="icon" width="50" height="50" />
+  <img src="https://skillicons.dev/icons?i=nginx" alt="icon" width="50" height="50" />
   <br>Nginx
   </td>
   <td align="center" width="90">
-  <img src="https://techstack-generator.vercel.app/raspberrypi-icon.svg" alt="icon" width="50" height="50" />
+  <img src="https://skillicons.dev/icons?i=raspberrypi" alt="icon" width="50" height="50" />
   <br>Raspberry
   </td>
   <td align="center" width="90">
@@ -379,6 +379,10 @@ I love being able to use the best of technology to help people's lives.
   <td align="center" width="90">
   <img src="https://skillicons.dev/icons?i=androidstudio" width="50" height="50" alt="Android" />
   <br>Android
+  </td>
+  <td align="center" width="90">
+  <img src="https://skillicons.dev/icons?i=flutter" width="50" height="50" alt="Flutter" />
+  <br>Flutter
   </td>
   <td align="center" width="90">
   <img src="https://skillicons.dev/icons?i=d3" width="50" height="50" alt="D3.js" />

@@ -263,10 +263,10 @@ I love being able to use the best of technology to help people's lives.
       <img src="https://skillicons.dev/icons?i=nodejs" width="50" height="50" alt="Node.js" />
       <br>Node.js
     </td>
-    <td align="center" width="90">
+    <!-- <td align="center" width="90">
       <img src="https://skillicons.dev/icons?i=express" width="50" height="50" alt="Express" />
       <br>Express
-    </td>
+    </td> -->
   </tr>
   <tr>
     <td align="center" width="90">
@@ -309,18 +309,19 @@ I love being able to use the best of technology to help people's lives.
       <img src="https://skillicons.dev/icons?i=r" width="50" height="50" alt="r" />
       <br>R
     </td>
+    <td align="center" width="90">
+      <img src="https://skillicons.dev/icons?i=rust" width="50" height="50" alt="Rust" />
+      <br>Rust
+    </td>
+    <td align="center" width="90">
+      <img src="https://skillicons.dev/icons?i=go" width="50" height="50" alt="Golang" />
+      <br>Golang
+    </td>
     
   </tr>
 
   <tr>
-    <td align="center" width="90">
-      <img src="https://skillicons.dev/icons?i=rust" width="50" height="50" alt="Next.js" />
-      <br>Rust
-    </td>
-    <td align="center" width="90">
-      <img src="https://skillicons.dev/icons?i=go" width="50" height="50" alt="Next.js" />
-      <br>Golang
-    </td>
+    
     <td align="center" width="90">
       <img src="https://skillicons.dev/icons?i=bun" width="50" height="50" alt="bun" />
       <br>Bun

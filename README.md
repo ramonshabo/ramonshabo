@@ -213,8 +213,8 @@ I love being able to use the best of technology to help people's lives.
   <br>Laravel
   </td>
   <td align="center" width="90">
-  <img src="https://skillicons.dev/icons?i=livewire" width="50" height="50" alt="laravel" />
-  <br>Livewire
+  <img src="https://skillicons.dev/icons?i=graphql" width="50" height="50" alt="GraphQL" />
+  <br>GraphQL
   </td>
   <td align="center" width="90">
   <img src="https://skillicons.dev/icons?i=gcp" width="50" height="50" alt="Google Cloud" />
@@ -258,6 +258,14 @@ I love being able to use the best of technology to help people's lives.
   <img src="https://skillicons.dev/icons?i=nodejs" width="50" height="50" alt="Node.js" />
   <br>Node.js
   </td>
+  <td align="center" width="90">
+  <img src="https://skillicons.dev/icons?i=rust" width="50" height="50" alt="Rust" />
+  <br>Rust
+  </td>
+  <td align="center" width="90">
+  <img src="https://skillicons.dev/icons?i=go" width="50" height="50" alt="Golang" />
+  <br>Golang
+  </td>
 </tr>
 <tr>
   <td align="center" width="90">
@@ -265,27 +273,19 @@ I love being able to use the best of technology to help people's lives.
   <br>Nest
   </td>
   <td align="center" width="90">
-  <img src="https://skillicons.dev/icons?i=graphql" width="50" height="50" alt="GraphQL" />
-  <br>GraphQL
-  </td>
-  <td align="center" width="90">
   <img src="https://skillicons.dev/icons?i=elasticsearch" width="50" height="50" alt="elasticsearch" />
   <br>Elastic
-  </td>
-  <td align="center" width="90">
-  <img src="https://techstack-generator.vercel.app/restapi-icon.svg" alt="icon" width="50" height="50" />
-  <br>RESTful API
   </td>
   <td align="center" width="90">
   <img src="https://skillicons.dev/icons?i=fastapi" alt="icon" width="50" height="50" />
   <br>FastAPI
   </td>
   <td align="center" width="90">
-  <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="50" height="50" />
+  <img src="https://skillicons.dev/icons?i=python" alt="icon" width="50" height="50" />
   <br>Python
   </td>
   <td align="center" width="90">
-  <img src="https://techstack-generator.vercel.app/django-icon.svg" alt="icon" width="50" height="50" />
+  <img src="https://skillicons.dev/icons?i=django" alt="icon" width="50" height="50" />
   <br>Django
   </td>
   <td align="center" width="90">
@@ -295,28 +295,6 @@ I love being able to use the best of technology to help people's lives.
   <td align="center" width="90">
   <img src="https://skillicons.dev/icons?i=r" width="50" height="50" alt="r" />
   <br>R
-  </td>
-</tr>
-<tr>
-  <td align="center" width="90">
-  <img src="https://skillicons.dev/icons?i=rust" width="50" height="50" alt="Rust" />
-  <br>Rust
-  </td>
-  <td align="center" width="90">
-  <img src="https://skillicons.dev/icons?i=go" width="50" height="50" alt="Golang" />
-  <br>Golang
-  </td>
-  <td align="center" width="90">
-  <img src="https://skillicons.dev/icons?i=bun" width="50" height="50" alt="bun" />
-  <br>Bun
-  </td>
-  <td align="center" width="90">
-  <img src="https://skillicons.dev/icons?i=kafka" width="50" height="50" alt="Next.js" />
-  <br>Kafka
-  </td>
-  <td align="center" width="90">
-  <img src="https://skillicons.dev/icons?i=jenkins" width="50" height="50" alt="Jenkins" />
-  <br>Jenkins
   </td>
   <td align="center" width="90">
   <img src="https://skillicons.dev/icons?i=tensorflow" width="50" height="50" alt="tensorflow" />
@@ -333,7 +311,7 @@ I love being able to use the best of technology to help people's lives.
 </tr>
 <tr>
   <td align="center" width="90">
-  <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" width="50" height="50" />
+  <img src="https://skillicons.dev/icons?i=mysql" alt="icon" width="50" height="50" />
   <br>MySQL
   </td>
   <td align="center" width="90">
@@ -357,12 +335,20 @@ I love being able to use the best of technology to help people's lives.
   <br>Flutter
   </td>
   <td align="center" width="90">
-  <img src="https://techstack-generator.vercel.app/docker-icon.svg" width="50" height="50" alt="Next.js" />
+  <img src="https://skillicons.dev/icons?i=docker" width="50" height="50" alt="Next.js" />
   <br>Docker
   </td>
   <td align="center" width="90">
-  <img src="https://techstack-generator.vercel.app/kubernetes-icon.svg" width="50" height="50" alt="Next.js" />
+  <img src="https://skillicons.dev/icons?i=kubernetes" width="50" height="50" alt="Next.js" />
   <br>Kubernetes
+  </td>
+    <td align="center" width="90">
+  <img src="https://skillicons.dev/icons?i=kafka" width="50" height="50" alt="Next.js" />
+  <br>Kafka
+  </td>
+  <td align="center" width="90">
+  <img src="https://skillicons.dev/icons?i=jenkins" width="50" height="50" alt="Jenkins" />
+  <br>Jenkins
   </td>
 </tr>
 <tr>

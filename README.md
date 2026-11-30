@@ -196,10 +196,6 @@ I love being able to use the best of technology to help people's lives.
       <img src="https://skillicons.dev/icons?i=tailwind" width="50" height="50" alt="Tailwind" />
       <br>Tailwind
     </td>
-    <!-- <td align="center" width="90">
-      <img src="https://techstack-generator.vercel.app/sass-icon.svg" alt="icon" width="50" height="50" />
-      <br>Sass
-    </td> -->
     <td align="center" width="90">
       <img src="https://skillicons.dev/icons?i=bootstrap" width="50" height="50" alt="Bootstrap" />
       <br>Bootstrap
@@ -208,10 +204,6 @@ I love being able to use the best of technology to help people's lives.
       <img src="https://skillicons.dev/icons?i=threejs" width="50" height="50" alt="Three.js" />
       <br>Three.js
     </td>
-    <!-- <td align="center" width="90">
-      <img src="https://techstack-generator.vercel.app/webpack-icon.svg" alt="icon" width="50" height="50" />
-      <br>Webpack
-    </td> -->
     <td align="center" width="90">
       <img src="https://skillicons.dev/icons?i=adonis" width="50" height="50" alt="adonis" />
       <br>Adonis
@@ -223,6 +215,14 @@ I love being able to use the best of technology to help people's lives.
      <td align="center" width="90">
       <img src="https://github.com/devicons/devicon/blob/master/icons/livewire/livewire-original.svg" width="50" height="50" alt="laravel" />
       <br>Livewire
+    </td>
+    <td align="center" width="90">
+      <img src="https://skillicons.dev/icons?i=gcp" width="50" height="50" alt="Google Cloud" />
+      <br>GCP
+    </td>
+    <td align="center" width="90">
+      <img src="https://skillicons.dev/icons?i=aws" width="50" height="50" alt="Amazon Web Service" />
+      <br>AWS
     </td>
   </tr>
 
@@ -325,14 +325,7 @@ I love being able to use the best of technology to help people's lives.
       <img src="https://skillicons.dev/icons?i=bun" width="50" height="50" alt="bun" />
       <br>Bun
     </td>
-    <td align="center" width="90">
-      <img src="https://skillicons.dev/icons?i=gcp" width="50" height="50" alt="Next.js" />
-      <br>GCP
-    </td>
-    <td align="center" width="90">
-      <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="icon" width="50" height="50" />
-      <br>AWS
-    </td>
+    
     <td align="center" width="90">
       <img src="https://skillicons.dev/icons?i=kafka" width="50" height="50" alt="Next.js" />
       <br>Kafka
